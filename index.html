@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>First Christmas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="snow" id="snow"></div>
+
+<div class="site">
+
+    <!-- NAVIGATION -->
+    <header class="topbar">
+        <div class="brand">A LITTLE CHRISTMAS BOOK ✦</div>
+        <nav>
+            <a href="#memories">Memories</a>
+            <a href="#letter">A Letter</a>
+            <a href="#favorites">You</a>
+            <a href="#song">Our Song</a>
+        </nav>
+    </header>
+
+    <!-- HERO / COVER -->
+    <section class="hero" id="home">
+        <div class="hero-inner">
+            <div class="eyebrow">December 26 · A little piece of Us</div>
+            <br>
+            <div class="cover-photo">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/vid.mp4" type="video/mp4">
+                </video>
+
+                <div class="photo-overlay">♥</div>
+
+                <small>our very first christmas</small>
+            </div>
+
+            <h1>First Christmas</h1>
+            <h2>and many more to come</h2>
+
+            <p>
+                “The best part of this season isn't what's
+                under the tree. It's who I'm spending it with.”
+            </p>
+
+            <button class="primary-btn"
+                onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">
+                Click Me ↓
+            </button>
+        </div>
+    </section>
+
+    <!-- PHOTO MEMORIES -->
+    <section class="section" id="memories">
+        <div class="section-heading">
+            <div class="kicker">Little moments</div>
+            <h2>Memories</h2>
+            <p>
+                A few little moments I want to keep close,
+                long after the Christmas lights come down.
+            </p>
+        </div>
+
+        <div class="memory-grid">
+            <div class="memory" style="--tilt:-2deg" onclick="openPhoto(this)">
+                <div class="pic">
+                    <div class="photo-stack">
+                        <img class="stack-front"
+                            src="assets/memory-1-1.jpg"
+                            alt="Memory background">
+
+                        <img class="stack-back"
+                            src="assets/memory-1-2.jpg"
+                            alt="Our memory 1"
+                            onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <div class="caption">The beginning</div>
+                <div class="sub">our first date???</div>
+            </div>
+
+            <div class="memory" style="--tilt:-2deg" onclick="openPhoto(this)">
+                <div class="pic">
+                    <div class="photo-stack">
+                        <img class="stack-front"
+                            src="assets/IMG_1894.jpg"
+                            alt="Memory background">
+
+                        <img class="stack-back"
+                            src="assets/IMG_0939.jpg"
+                            alt="Our memory 1"
+                            onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <div class="caption">Your smile</div>
+                <div class="sub">my favorite view</div>
+            </div>
+
+            <div class="memory" style="--tilt:-2deg" onclick="openPhoto(this)">
+                <div class="pic">
+                    <div class="photo-stack">
+                        <img class="stack-front"
+                            src="assets/bdg1.jpeg"
+                            alt="Memory background">
+
+                        <img class="stack-back"
+                            src="assets/bdg2.jpeg"
+                            alt="Our memory 1"
+                            onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <div class="caption">A little adventure</div>
+                <div class="sub">obviously fun, need more trip!!</div>
+            </div>
+
+            <div class="memory" style="--tilt:-2deg" onclick="openPhoto(this)">
+                <div class="pic">
+                    <div class="photo-stack">
+                        <img class="stack-front"
+                            src="assets/IMG_0946.jpg"
+                            alt="Memory background">
+
+                        <img class="stack-back"
+                            src="assets/IMG_0819.jpg"
+                            alt="Our memory 1"
+                            onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <div class="caption">Your Silly Face</div>
+                <div class="sub">yet still my favorite</div>
+            </div>
+            
+            <div class="memory" style="--tilt:-2deg" onclick="openPhoto(this)">
+                <div class="pic">
+                    <div class="photo-stack">
+                        <img class="stack-front"
+                            src="assets/food-1.jpeg"
+                            alt="Memory background">
+
+                        <img class="stack-back"
+                            src="assets/food-2.jpeg"
+                            alt="Our memory 1"
+                            onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <div class="caption">Some Meal We Prep</div>
+                <div class="sub">and yeaa so good...</div>
+            </div>
+
+            <div class="memory" style="--tilt:-2deg" onclick="openPhoto(this)">
+                <div class="pic">
+                    <div class="photo-stack">
+                        <img class="stack-front"
+                            src="assets/cake-2.jpeg"
+                            alt="Memory background">
+
+                        <img class="stack-back"
+                            src="assets/cake-1.jpeg"
+                            alt="Our memory 1"
+                            onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <div class="caption">Your Birthday</div>
+                <div class="sub">thought you had just turned 17 because you look so young</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section class="section red" id="letter">
+        <div class="section-heading">
+            <div class="kicker">A note from my heart</div>
+            <h2>A Christmas Letter For You</h2>
+            <p>There's something I wanted to tell you. Tap the envelope to open it.</p>
+        </div>
+
+        <div class="envelope-wrap">
+            <div class="envelope" id="envelope" onclick="toggleLetter()">
+                <div class="seal">♥</div>
+            </div>
+
+            <div class="envelope-label">To my favorite person</div>
+
+            <div class="letter-content" id="letterContent">
+                <div class="note">
+                    <div class="letter-top">My dearest Bei,</div>
+
+                    <p>It's our first Christmas together, and I honestly couldn't ask for a sweeter gift than having you by my side.
+
+Thank you for the little & big things, the laughter, efforts, random conversations, and all the moments we share that become special simply because they're with you.
+
+Even through the painful moments, bad days, cranky moods, and the times we don't see eye to eye, I'm grateful that we still choose to communicate, trust each other, and understand one another.
+ I know we won't always have perfect days, but I hope we never stop choosing to work through them side by side.
+
+I hope this is the first of many Christmases we get to celebrate together. More laughs, more silly photos, more warm hugs, and more memories.
+
+I also pray for your health, happiness, and for all your dreams and goals to come true in His perfect timing.
+
+Wherever life takes us, I hope we always find our way back to moments like this.
+
+Merry Christmas, Bei. I'm so happy it's you.</p>
+
+                    <div class="signature">Big-Big Loves ♡</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAVORITE THINGS -->
+    <section class="section green" id="favorites">
+        <div class="section-heading">
+            <div class="kicker">In case you ever forget</div>
+            <h2>My Favorite Things About You</h2>
+            <p>Some of the reasons you make ordinary days feel a little more magical.</p>
+        </div>
+
+        <div class="favorites">
+            <div class="favorite">
+                <div class="icon">☼</div>
+                <h3>Your smile</h3>
+                <p>It has a way of making even my longest days feel lighter.</p>
+            </div>
+
+            <div class="favorite">
+                <div class="icon">♡</div>
+                <h3>Your heart</h3>
+                <p>The kindness and warmth you bring into the little things.</p>
+            </div>
+
+            <div class="favorite">
+                <div class="icon">✧</div>
+                <h3>Being us</h3>
+                <p>I love that I get to make memories, laugh, and grow with you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RELATIONSHIP TIMELINE -->
+    <section class="section red" id="timeline">
+        <div class="section-heading">
+            <div class="kicker">A story still being written</div>
+            <h2>Our Little Timeline</h2>
+            <p>From one lovely moment to the next.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="moment" style="text-align: right;">
+                <small>February 21</small>
+                <h3>First Intense Chat?</h3>
+                <p>The day an ordinary moment became the start of something special.</p>
+            </div>
+
+            <div class="moment">
+                <small>March</small>
+                <h3>We text a lot, A LOT</h3>
+                <p>We've shared so many conversations, big and small. It would be so cute to look back and remember them all.</p>
+            </div>
+
+            <div class="moment" style="text-align: right;">
+                <small>March 07</small>
+                <h3>First Date?</h3>
+                <p>Ollie and Mongsim as witnesses to our date..</p>
+            </div>
+
+            <div class="moment">
+                <small>March 14</small>
+                <h3>First Grocery Hopping</h3>
+                <p>Oii, so fun.. we need moret trip.</p>
+            </div>
+
+            <div class="moment"style="text-align: right;">
+                <small>March 29</small>
+                <h3>Our Very First Photobox</h3>
+                <p>And yea.. we hug each other :)</p>
+            </div>
+
+            <div class="moment">
+                <small>May 01</small>
+                <h3>Bandung Trip</h3>
+                <p>We cook together for the first time.</p>
+            </div>
+
+            <div class="moment"style="text-align: right;">
+                <small>June 20</small>
+                <h3>Pekan Raya Jakarta</h3>
+                <p>Spontaneously buying tickets and braving the heat together.</p>
+            </div>
+
+            <div class="moment">
+                <small>July 17</small>
+                <h3>Ester's Day</h3>
+                <p>Happy Birthday Dear, sorry for making you mad.</p>
+            </div>
+
+            <div class="moment"style="text-align: right;">
+                <small>December 13</small>
+                <h3>First Christmas</h3>
+                <p>May the joy of Christmas fill us.</p>
+            </div>
+
+            <div class="moment">
+                <small>Coming soon</small>
+                <h3>All the Days ahead</h3>
+                <p>Here's to all the little things we'll make together.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE CHRISTMAS EXPERIENCE -->
+    <section class="section interactive-section" id="little-surprises">
+
+        <div class="section-heading">
+            <div class="kicker">A little something for you</div>
+            <h2>Little Surprises</h2>
+            <p>JKT-TGR IS FREAKING HOT RIGHT?</p>
+        </div>
+
+        <!-- GIFT BOX -->
+        <div class="gift-area">
+            <div class="gift-box" id="giftBox" onclick="openGift()">
+                <div class="gift-lid"></div>
+                <div class="gift-body">
+                    <div class="gift-ribbon"></div>
+                </div>
+                <div class="gift-bow">♡</div>
+            </div>
+
+            <p class="gift-hint" id="giftHint">
+                Here's a little gift for you. Tap the gift ♡
+            </p>
+
+            <div class="gift-message" id="giftMessage">
+
+            <div class="gift-heart">♥</div>
+
+            <h3>A Little Gift For You!</h3>
+
+            <p>
+                Taddaaaa~~~ ♡
+            </p>
+
+            <img
+                src="assets/Cover-Fan-JETE-TF1-1.jpg"
+                alt="Your Christmas Surprise"
+                class="gift-product-image"
+            >
+
+            <h3>Hope you like it, Bei!</h3>
+
+            <span>With all my love ♡</span>
+
+        </div>
+        </div>
+
+        <div class="interactive-divider">✦ ♡ ✦</div>
+
+        <!-- LOVE MESSAGE GENERATOR -->
+        <div class="message-area">
+            <div class="kicker">A message just for you</div>
+            <h3>Open a Little Love Note</h3>
+            <p>Pick a heart. I have something to tell you.</p>
+
+            <div class="heart-options">
+                <button onclick="showLoveNote(0)">♡</button>
+                <button onclick="showLoveNote(1)">♡</button>
+                <button onclick="showLoveNote(2)">♡</button>
+                <button onclick="showLoveNote(3)">♡</button>
+                <button onclick="showLoveNote(4)">♡</button>
+            </div>
+
+            <div class="love-note-result" id="loveNoteResult">
+                Choose one of the hearts above...
+            </div>
+        </div>
+        
+        <div class="interactive-divider">✦ ♡ ✦</div>
+
+        <!-- LOVE BUTTON -->
+        <!-- A THOUSAND LITTLE LOVES -->
+        <div class="love-button-area">
+        <div class="kicker">One last thing</div>
+        <h3>A Thousand Little Loves</h3>
+        <p>
+            If I could send you all the love in my heart,
+            this is what it would look like. ♡
+        </p>
+
+        <button class="big-love-btn" onclick="sendLove()">
+            ♥ Send You All My Love
+        </button>
+
+        <div class="love-counter" id="loveCounter">
+            0 little hearts sent
+        </div>
+
+        <div class="love-caption" id="loveCaption">
+            Every little heart is a reminder that I love you. ♡
+        </div>
+
+    </div>
+
+    </section>
+    
+    <!-- OUR SONG -->
+    <section class="section green" id="song">
+        <div class="section-heading">
+            <div class="kicker">Press play & think of us</div>
+            <h2>Our Song</h2>
+            <p>Every love story deserves a soundtrack.</p>
+        </div>
+
+        <div class="song-area">
+            <div class="vinyl" id="vinyl">
+                <div class="vinyl-center">Our song</div>
+            </div>
+
+            <div class="song-copy">
+                <div class="kicker">A song that feels like us</div>
+                <h3>Double Take</h3>
+                <p>
+                    Dhruv<br>
+                </p>
+
+                <button class="play-btn" id="playBtn" onclick="toggleMusic()">
+                    ▶ Play our song
+                </button>
+
+                <audio
+                    id="backgroundAudio"
+                    src="assets/tunetank.mp3"
+                    loop
+                    preload="auto"
+                    autoplay>
+                </audio>
+                <audio id="audio" src="assets/Dhruv.mp3"></audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="big">Merry Christmas, my love ♥</div>
+        <p>Our first Christmas together · and the beginning of many more</p>
+        <div style="color:#c7a66a;margin-top:18px">✦ ❄ ✦</div>
+    </footer>
+
+</div>
+
+<!-- PHOTO POPUP -->
+<!-- PHOTO POPUP / SWIPE GALLERY -->
+<div class="modal" id="photoModal" onclick="closePhoto()">
+    <div class="modal-inner" onclick="event.stopPropagation()">
+
+        <button class="close" onclick="closePhoto()">×</button>
+
+        <button class="gallery-arrow prev"
+            onclick="changePhoto(-1)">❮</button>
+
+        <img id="modalImg" src="" alt="Memory">
+
+        <button class="gallery-arrow next"
+            onclick="changePhoto(1)">❯</button>
+
+        <div class="modal-caption" id="modalCaption"></div>
+
+        <div class="gallery-counter" id="galleryCounter"></div>
+    </div>
+</div>
+
+
+<!-- Floating Music Toggle -->
+<button
+    id="floatingMuteBtn"
+    class="floating-mute-btn"
+    onclick="toggleMute()"
+    aria-label="Mute music"
+    title="Mute / Unmute music"
+>
+    <span id="muteIcon">♫</span>
+</button>
+
+<script>
+/* LOVE LETTER */
+function toggleLetter() {
+    document.getElementById('envelope').classList.toggle('open');
+    document.getElementById('letterContent').classList.toggle('show');
+}
+
+/* PHOTO GALLERY / SWIPE PER CARD */
+
+let currentPhotos = [];
+let currentPhotoIndex = 0;
+
+function openPhoto(card) {
+
+    // Only get photos from the clicked card
+    const images = Array.from(
+        card.querySelectorAll('.photo-stack img')
+    ).filter(img =>
+        img.complete &&
+        img.naturalWidth > 0 &&
+        img.style.display !== 'none'
+    );
+
+    if (images.length === 0) return;
+
+    currentPhotos = images.map(img => img.src);
+    currentPhotoIndex = 0;
+
+    document.getElementById('modalCaption').textContent =
+        card.querySelector('.caption').textContent;
+
+    document.getElementById('photoModal').classList.add('show');
+
+    displayPhoto();
+}
+
+function displayPhoto() {
+
+    document.getElementById('modalImg').src =
+        currentPhotos[currentPhotoIndex];
+
+    document.getElementById('galleryCounter').textContent =
+        (currentPhotoIndex + 1) + ' / ' + currentPhotos.length;
+
+    // Hide arrows if only one photo
+    document.querySelector('.gallery-arrow.prev').style.display =
+        currentPhotos.length > 1 ? 'grid' : 'none';
+
+    document.querySelector('.gallery-arrow.next').style.display =
+        currentPhotos.length > 1 ? 'grid' : 'none';
+}
+
+function changePhoto(direction) {
+
+    if (currentPhotos.length <= 1) return;
+
+    currentPhotoIndex += direction;
+
+    // Loop back to first or last photo
+    if (currentPhotoIndex >= currentPhotos.length) {
+        currentPhotoIndex = 0;
+    }
+
+    if (currentPhotoIndex < 0) {
+        currentPhotoIndex = currentPhotos.length - 1;
+    }
+
+    displayPhoto();
+}
+
+function closePhoto() {
+    document.getElementById('photoModal').classList.remove('show');
+}
+
+// SWIPE SUPPORT FOR MOBILE
+let touchStartX = 0;
+let touchEndX = 0;
+
+const modalImage = document.getElementById('modalImg');
+
+modalImage.addEventListener('touchstart', function(e) {
+    touchStartX = e.changedTouches[0].screenX;
+}, { passive: true });
+
+modalImage.addEventListener('touchend', function(e) {
+    touchEndX = e.changedTouches[0].screenX;
+
+    const difference = touchStartX - touchEndX;
+
+    if (Math.abs(difference) > 45) {
+        changePhoto(difference > 0 ? 1 : -1);
+    }
+}, { passive: true });
+
+// KEYBOARD SUPPORT
+document.addEventListener('keydown', function(e) {
+
+    const modal = document.getElementById('photoModal');
+
+    if (!modal.classList.contains('show')) return;
+
+    if (e.key === 'ArrowRight') changePhoto(1);
+    if (e.key === 'ArrowLeft') changePhoto(-1);
+    if (e.key === 'Escape') closePhoto();
+
+});
+
+/* ==================================
+   DUAL MUSIC PLAYER
+   Background Music + Our Song
+================================== */
+
+const audio = document.getElementById('audio');
+const backgroundAudio = document.getElementById('backgroundAudio');
+
+const vinyl = document.getElementById('vinyl');
+const playBtn = document.getElementById('playBtn');
+
+let backgroundStarted = false;
+
+/* PLAY BACKGROUND MUSIC */
+function playBackgroundMusic() {
+
+    // Jangan memainkan background jika Dhruv sedang diputar
+    if (!audio.paused) return;
+
+    backgroundAudio.play()
+        .then(() => {
+            backgroundStarted = true;
+        })
+        .catch(() => {
+            // Browser mungkin memblokir autoplay.
+            // Musik akan dicoba kembali pada interaksi pertama.
+        });
+}
+
+/* INITIAL AUTOPLAY */
+window.addEventListener('load', () => {
+    playBackgroundMusic();
+});
+
+/* FALLBACK FOR BROWSER AUTOPLAY POLICY */
+function startBackgroundOnInteraction() {
+
+    if (audio.paused && backgroundAudio.paused) {
+        playBackgroundMusic();
+    }
+}
+
+document.addEventListener(
+    'click',
+    startBackgroundOnInteraction,
+    { once: true }
+);
+
+document.addEventListener(
+    'touchstart',
+    startBackgroundOnInteraction,
+    { once: true, passive: true }
+);
+
+/* PLAY / PAUSE OUR SONG - DHRUV */
+function toggleMusic() {
+
+    if (audio.paused) {
+
+        // Pause background music first
+        backgroundAudio.pause();
+
+        // Play Dhruv
+        audio.play()
+            .then(() => {
+                vinyl.classList.add('playing');
+                playBtn.textContent = 'Ⅱ Pause our song';
+            })
+            .catch(() => {
+
+                // If Dhruv cannot play, resume background music
+                vinyl.classList.remove('playing');
+                playBtn.textContent = '▶ Play our song';
+
+                playBackgroundMusic();
+            });
+
+    } else {
+
+        // Pause Dhruv
+        audio.pause();
+
+        // Resume background music
+        vinyl.classList.remove('playing');
+        playBtn.textContent = '▶ Play our song';
+
+        playBackgroundMusic();
+    }
+}
+
+/* WHEN DHRUV FINISHES */
+audio.addEventListener('ended', () => {
+
+    vinyl.classList.remove('playing');
+    playBtn.textContent = '▶ Play our song';
+
+    // Automatically resume background music
+    playBackgroundMusic();
+});
+
+/* HANDLE DHRUV PAUSE */
+audio.addEventListener('pause', () => {
+
+    vinyl.classList.remove('playing');
+    playBtn.textContent = '▶ Play our song';
+
+    // Resume background music if Dhruv is paused
+    playBackgroundMusic();
+});
+
+/* HANDLE DHRUV PLAY */
+audio.addEventListener('play', () => {
+
+    // Ensure background music stops
+    backgroundAudio.pause();
+
+    vinyl.classList.add('playing');
+    playBtn.textContent = 'Ⅱ Pause our song';
+});
+
+
+/* SNOW GENERATOR */
+const snow = document.getElementById('snow');
+
+for (let i = 0; i < 38; i++) {
+    const flake = document.createElement('span');
+    flake.className = 'snowflake';
+    flake.textContent = ['❄', '✦', '·'][Math.floor(Math.random() * 3)];
+    flake.style.left = Math.random() * 100 + '%';
+    flake.style.animationDuration = (7 + Math.random() * 12) + 's';
+    flake.style.animationDelay = (-Math.random() * 18) + 's';
+    flake.style.fontSize = (8 + Math.random() * 13) + 'px';
+    snow.appendChild(flake);
+}
+
+/* ==================================
+   INTERACTIVE CHRISTMAS FEATURES
+================================== */
+
+/* GIFT BOX */
+function openGift() {
+    const box = document.getElementById('giftBox');
+    const message = document.getElementById('giftMessage');
+    const hint = document.getElementById('giftHint');
+
+    box.classList.add('open');
+    message.classList.add('show');
+
+    hint.textContent = 'A little gift, made with love ♡';
+
+    createHeart(window.innerWidth / 2, window.innerHeight / 2);
+}
+
+/* LOVE NOTES */
+const loveNotes = [
+    "You are my favorite hello and my hardest goodbye. ♡",
+    "If I had to choose again, I would still choose you.",
+    "You make ordinary days feel like the most beautiful memories.",
+    "My favorite place will always be wherever you are. ♥",
+    "Please don't randomly activate your angry bird mode and stay mad at me for 1-3 business days. 😭"
+];
+
+function showLoveNote(index) {
+    const result = document.getElementById('loveNoteResult');
+
+    result.style.opacity = '0';
+
+    setTimeout(() => {
+        result.textContent = loveNotes[index];
+        result.style.opacity = '1';
+    }, 200);
+
+    createHeart(window.innerWidth / 2, window.innerHeight / 2);
+}
+
+/* DATE PICKER */
+function chooseDate(activity) {
+    const result = document.getElementById('dateResult');
+
+    result.textContent = '♡ It\'s a date! ' + activity;
+
+    result.style.animation = 'none';
+    void result.offsetWidth;
+    result.style.animation = 'appear .5s ease';
+
+    createHeart(window.innerWidth / 2, window.innerHeight / 2);
+}
+
+/* LOVE COUNTER */
+/* A THOUSAND LITTLE LOVES */
+
+let heartCount = 0;
+
+function sendLove() {
+
+    heartCount++;
+
+    const counter = document.getElementById('loveCounter');
+    const caption = document.getElementById('loveCaption');
+    const button = document.querySelector('.big-love-btn');
+
+    // Update counter
+    counter.textContent =
+        heartCount + (heartCount === 1
+            ? ' little heart sent ♥'
+            : ' little hearts sent ♥');
+
+    // Sweet messages
+    const messages = [
+        "A little piece of my heart, just for you. ♡",
+        "If only you knew how much I love you. ♥",
+        "Sending you a thousand kisses. ♡",
+        "My heart will always find its way to you. ♥",
+        "You are my favorite person, always. ♡"
+    ];
+
+    caption.textContent =
+        messages[Math.floor(Math.random() * messages.length)];
+
+    // Button animation
+    button.animate([
+        { transform: 'scale(1)' },
+        { transform: 'scale(1.12)' },
+        { transform: 'scale(1)' }
+    ], {
+        duration: 350,
+        easing: 'ease-out'
+    });
+
+    // Generate 150 flying hearts
+    const totalHearts = 150;
+
+    const centerX = window.innerWidth / 2;
+    const centerY = window.innerHeight / 2;
+
+    const colors = [
+        '#ff4d6d',
+        '#ff8fa3',
+        '#ffc2d1',
+        '#fff0f3',
+        '#e8c98c',
+        '#ffffff'
+    ];
+
+    for (let i = 0; i < totalHearts; i++) {
+
+        setTimeout(() => {
+
+            const heart = document.createElement('span');
+
+            heart.className = 'flying-heart';
+
+            heart.textContent = ['♥', '♡', '❤'][
+                Math.floor(Math.random() * 3)
+            ];
+
+            const angle = Math.random() * Math.PI * 2;
+
+            const distance =
+                100 + Math.random() * Math.max(
+                    150,
+                    Math.min(window.innerWidth, window.innerHeight) * .65
+                );
+
+            const endX = centerX + Math.cos(angle) * distance;
+            const endY = centerY + Math.sin(angle) * distance;
+
+            const size = 12 + Math.random() * 25;
+            const duration = 1.8 + Math.random() * 2.2;
+
+            heart.style.color =
+                colors[Math.floor(Math.random() * colors.length)];
+
+            heart.style.fontSize = size + 'px';
+
+            heart.style.setProperty('--start-x', centerX + 'px');
+            heart.style.setProperty('--start-y', centerY + 'px');
+
+            heart.style.setProperty('--end-x', endX + 'px');
+            heart.style.setProperty('--end-y', endY + 'px');
+
+            heart.style.setProperty(
+                '--rotation',
+                (Math.random() * 720 - 360) + 'deg'
+            );
+
+            heart.style.setProperty(
+                '--duration',
+                duration + 's'
+            );
+
+            document.body.appendChild(heart);
+
+            heart.addEventListener('animationend', () => {
+                heart.remove();
+            });
+
+        }, i * 8);
+
+    }
+}
+/* HEART ANIMATION */
+function createHeart(x, y) {
+    const heart = document.createElement('span');
+
+    heart.className = 'floating-heart';
+    heart.textContent = ['♥', '♡', '❤'][Math.floor(Math.random() * 3)];
+
+    heart.style.left = x + 'px';
+    heart.style.top = y + 'px';
+    heart.style.fontSize = (15 + Math.random() * 20) + 'px';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 2000);
+}
+
+/* SCROLL REVEAL */
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+/* Apply reveal to existing sections */
+document.querySelectorAll(
+    '.section-heading, .memory, .favorite, .moment, .song-area'
+).forEach(element => {
+    element.classList.add('reveal-item');
+    revealObserver.observe(element);
+});
+
+/* ==================================
+   FLOATING MUTE / UNMUTE
+================================== */
+
+const muteBtn = document.getElementById('floatingMuteBtn');
+const muteIcon = document.getElementById('muteIcon');
+
+let isMusicMuted = false;
+
+function toggleMute() {
+    isMusicMuted = !isMusicMuted;
+
+    // Mute / unmute kedua audio
+    backgroundAudio.muted = isMusicMuted;
+    audio.muted = isMusicMuted;
+
+    // Update tampilan tombol
+    if (isMusicMuted) {
+        muteIcon.textContent = '♪';
+        muteBtn.classList.add('muted');
+        muteBtn.setAttribute('aria-label', 'Unmute music');
+    } else {
+        muteIcon.textContent = '♫';
+        muteBtn.classList.remove('muted');
+        muteBtn.setAttribute('aria-label', 'Mute music');
+
+        // Pastikan musik yang seharusnya aktif tetap berjalan
+        if (audio.paused) {
+            playBackgroundMusic();
+        }
+    }
+}
+</script>
+
+</body>
+</html>
